@@ -1,0 +1,5 @@
+﻿model_id,service,commercial_type,price_rmb,term,condition,effective_or_access_date,source_id,confidence
+M3,Standard connectivity,Included time-limited,0,8 years,New vehicles; from first delivery; specific entertainment needs Wi-Fi or hotspot,2026-12-24,S11,Official indexed excerpt; recheck
+M3,Premium connectivity monthly,Paid subscription,9.99,1 month,Premium functions via vehicle cellular connection; some content charged separately,2026-12-24,S11,Official indexed excerpt; S12 corroborates monthly price
+M3,Premium connectivity annual/2-year,Pre-delivery paid option,,1 or 2 years,Eligible Model 3/Y new orders from 2025-10-01; exact package price unverified,2025-10-01,S12,Official terms
+ET5,Car connectivity,First-owner included benefit,0,6 years,"Up to 8 GB/month; 2025 launch offer, first owners only",2025-05-26,S05,Dated OEM launch terms

@@ -1,0 +1,61 @@
+﻿model_id,feature_id,status,value,source_id,access_date,evidence_note
+M03,soc,A,MediaTek MT8676,S01,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+M03,screen,A,15.6 in,S01,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+M03,voice,A,Four-zone recognition; offline dialogue,S01,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+M03,rear,U,,S01,2026-12-24,Not confirmed in reviewed source set; not absence.
+M03,hud,U,,S01,2026-12-24,Not confirmed in reviewed source set; not absence.
+M03,nav,A,Offline / phone-integrated navigation,S01,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+M03,key,A,Bluetooth phone key,S01,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+M03,remote,A,App monitoring and control,S01,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+M03,ota,A,Full-vehicle OTA service,S01,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+M03,net,A,5G,S01,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,soc,A,Snapdragon SA8295P; Turing cockpit chip also listed,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,screen,A,15.6 in,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,voice,A,Four-zone recognition; offline dialogue,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,rear,A,8 in,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,hud,A,87 in projected display,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,nav,A,Lane-level and offline navigation,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,key,A,Digital key / NFC,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,remote,A,App monitoring and control,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,ota,A,Full-vehicle OTA service,S02,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+G7,net,S,5G,S02,2026-12-24,Four repeated 5G values align with the four listed trims.
+SEA,soc,U,,S03,2026-12-24,Not confirmed in reviewed source set; not absence.
+SEA,screen,U,,S03,2026-12-24,Not confirmed in reviewed source set; not absence.
+SEA,voice,A,DiLink100 voice interaction,S03,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+SEA,rear,U,,S03,2026-12-24,Not confirmed in reviewed source set; not absence.
+SEA,hud,U,,S03,2026-12-24,Not confirmed in reviewed source set; not absence.
+SEA,nav,U,,S03,2026-12-24,Not confirmed in reviewed source set; not absence.
+SEA,key,A,Bluetooth / NFC phone key,S03,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+SEA,remote,A,Ocean app cloud remote service,S03,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+SEA,ota,U,,S03,2026-12-24,Not confirmed in reviewed source set; not absence.
+SEA,net,U,,S03,2026-12-24,Not confirmed in reviewed source set; not absence.
+L6,soc,S,Snapdragon 8295P,S04,2026-12-24,Explicitly standard on both launch trims; ADAS processors excluded.
+L6,screen,U,,S04,2026-12-24,Not confirmed in reviewed source set; not absence.
+L6,voice,A,Mind GPT assistant,S04,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+L6,rear,U,,S04,2026-12-24,Not confirmed in reviewed source set; not absence.
+L6,hud,U,,S04,2026-12-24,Not confirmed in reviewed source set; not absence.
+L6,nav,U,,S04,2026-12-24,Not confirmed in reviewed source set; not absence.
+L6,key,U,,S04,2026-12-24,Not confirmed in reviewed source set; not absence.
+L6,remote,U,,S04,2026-12-24,Not confirmed in reviewed source set; not absence.
+L6,ota,U,,S04,2026-12-24,Not confirmed in reviewed source set; not absence.
+L6,net,U,,S04,2026-12-24,Not confirmed in reviewed source set; not absence.
+ET5,soc,U,,S05,2026-12-24,Not confirmed in reviewed source set; not absence.
+ET5,screen,A,15.6 in AMOLED horizontal,S05,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+ET5,voice,A,NOMI intelligence assistant,S05,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+ET5,rear,U,,S05,2026-12-24,Not confirmed in reviewed source set; not absence.
+ET5,hud,S,18.8 in W-HUD,S05,2026-12-24,Explicitly standard on both new ET5 and ET5T at launch.
+ET5,nav,U,,S05,2026-12-24,Not confirmed in reviewed source set; not absence.
+ET5,key,A,iPhone digital key / NFC / UWB,S05,2026-12-24,Model-level documentation; exact trim availability not independently verified.
+ET5,remote,U,,S05,2026-12-24,Not confirmed in reviewed source set; not absence.
+ET5,ota,U,,S05,2026-12-24,Not confirmed in reviewed source set; not absence.
+ET5,net,U,,S05,2026-12-24,Not confirmed in reviewed source set; not absence.
+M3,soc,U,,S06,2026-12-24,Not confirmed in reviewed source set; not absence.
+M3,screen,A,Front touchscreen (size unverified),S06,2026-12-24,China owner manual documents capability; no specific trim entitlement verified.
+M3,voice,A,Voice commands,S07,2026-12-24,China owner manual documents capability; no specific trim entitlement verified.
+M3,rear,A,Rear display (configuration-dependent),S06,2026-12-24,China owner manual documents capability; no specific trim entitlement verified.
+M3,hud,U,,S06,2026-12-24,Not confirmed in reviewed source set; not absence.
+M3,nav,A,Navigation by voice,S07,2026-12-24,China owner manual documents capability; no specific trim entitlement verified.
+M3,key,A,Paired phone key,S08,2026-12-24,China owner manual documents capability; no specific trim entitlement verified.
+M3,remote,A,Mobile app remote communication,S09,2026-12-24,China owner manual documents capability; no specific trim entitlement verified.
+M3,ota,A,Wireless software updates,S10,2026-12-24,China owner manual documents capability; no specific trim entitlement verified.
+M3,net,U,,S06,2026-12-24,Not confirmed in reviewed source set; not absence.

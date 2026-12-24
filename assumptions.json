@@ -1,0 +1,9 @@
+{
+  "disclaimer":"All inputs are analyst-selected illustrative assumptions, not Bosch quotes, forecasts, contracts or internal data.",
+  "common":{"ramp":[0.5,0.85,1],"nre":22,"fixed":8,"discount":0.10},
+  "cases":{
+    "downside":{"pool":300000,"fit":0.6,"award":0.25,"asp":1700,"cost":1500,"erosion":0.10,"learning":0.03},
+    "base":{"pool":300000,"fit":0.7,"award":0.4,"asp":1900,"cost":1450,"erosion":0.08,"learning":0.05},
+    "upside":{"pool":300000,"fit":0.8,"award":0.5,"asp":2000,"cost":1400,"erosion":0.05,"learning":0.06}
+  }
+}

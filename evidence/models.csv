@@ -1,0 +1,7 @@
+﻿model_id,model,snapshot,market,effective_or_access_date,price_min_rmb,price_max_rmb,price_basis,source_id
+M03,XPeng MONA M03,2026 configuration,China,2026-12-24,119800,151800,Current listed suggested retail; 6 listed trims,S01
+G7,XPeng G7,2026 configuration,China,2026-12-24,195800,205800,"Current listed suggested retail; 4 listed trims, BEV and EREV",S02
+SEA,BYD Seagull,Smart Driving Edition,China,2026-12-24,,,Named edition; price not verified,S03
+L6,Li Auto L6,2024 launch,China,2024-04-18,249800,279800,"Launch retail, Pro and Max",S04
+ET5,NIO ET5,2025 launch,China,2025-05-26,298000,,Launch starting price with battery; BaaS excluded,S05
+M3,Tesla Model 3,China online manuals,China,2026-12-24,,,Manual evidence; no verified price or trim,S06

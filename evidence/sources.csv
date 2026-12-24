@@ -1,0 +1,14 @@
+﻿source_id,publisher,title,source_type,language,url,locator_and_limit
+S01,XPeng,2026 MONA M03 configuration,Configuration table,zh,https://www.xiaopeng.com/m03_2026/configuration.html,"Trim/price rows, cockpit section; symbol formatting lost in text extraction"
+S02,XPeng,2026 G7 configuration,Configuration table,zh,https://www.xiaopeng.com/G7_2026/configuration.html,"Trim/price rows, cockpit section; symbol formatting lost in text extraction"
+S03,BYD,Seagull Smart Driving Edition,Product page,zh,https://prod2.byd.com/cn/ocean-home/models/haiou/haiou-zhijia,"Smart cabin and smart access; historic named edition, not current lineup claim"
+S04,Li Auto,"L6 launch, 18 Apr 2024",Dated launch release,en,https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-launches-li-l6-five-seat-premium-family-suv,Explicit both-trim cockpit hardware; launch prices
+S05,NIO,"New ET5 and ET5T launch, 26 May 2025",Dated launch release,en,https://www.nio.com/news/20250525001,China launch pricing and features; first-owner connectivity benefit
+S06,Tesla,Model 3 touchscreen,Owner manual,zh,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-518C51C1-E9AC-4A68-AE12-07F4FF8C881E.html,Front touchscreen and rear display controls; manual applicability varies
+S07,Tesla,Model 3 voice commands,Owner manual,zh,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-EA1715B0-A3A6-454E-995A-8AA2C3A32D44.html,Voice operations and navigation
+S08,Tesla,Model 3 keys,Owner manual,zh,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-E004FAB7-1C71-448F-9492-CACF301304D2.html,Phone key pairing
+S09,Tesla,Model 3 mobile app,Owner manual,zh,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-F6E2CD5E-F226-4167-AC48-BD021D1FFDAB.html,Remote app communication
+S10,Tesla,Model 3 software updates,Owner manual,zh,https://www.tesla.cn/ownersmanual/model3/zh_cn/GUID-A5A60CB3-7659-4B08-B2FD-AFD12C2D6EE1.html,Wireless software update service
+S11,Tesla,China connectivity,Service terms (indexed excerpt),zh,https://www.tesla.cn/support/connectivity,"Official search excerpt: price and term; full page not retrievable, recheck before client delivery"
+S12,Tesla,Premium connectivity annual package,Service terms,zh,https://www.tesla.cn/support/1-year-premium-connectivity,Delivery-before purchase eligibility from 2025-10-01; monthly renewal price in indexed excerpt
+S13,XPeng,MONA M03 product page,Product page,zh,https://www.xiaopeng.com/m03.html,"MT8676, 15.6 inch, Tianji AIOS, AI voice; model family"
